@@ -1,0 +1,14 @@
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\bin\Debug\net9.0\Buscar calificación específica.exe
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\bin\Debug\net9.0\Buscar calificación específica.deps.json
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\bin\Debug\net9.0\Buscar calificación específica.runtimeconfig.json
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\bin\Debug\net9.0\Buscar calificación específica.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\bin\Debug\net9.0\Buscar calificación específica.pdb
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\obj\Debug\net9.0\Buscar calificación específica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\obj\Debug\net9.0\Buscar calificación específica.AssemblyInfoInputs.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\obj\Debug\net9.0\Buscar calificación específica.AssemblyInfo.cs
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\obj\Debug\net9.0\Buscar calificación específica.csproj.CoreCompileInputs.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\obj\Debug\net9.0\Buscar calificación específica.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\obj\Debug\net9.0\refint\Buscar calificación específica.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\obj\Debug\net9.0\Buscar calificación específica.pdb
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\obj\Debug\net9.0\Buscar calificación específica.genruntimeconfig.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 2\Buscar calificación específica\obj\Debug\net9.0\ref\Buscar calificación específica.dll
